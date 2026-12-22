@@ -1,0 +1,13 @@
+{
+  "name": "secret-output-guard",
+  "displayName": "Secret Output Guard",
+  "version": "0.1.0",
+  "description": "Finds secret-shaped values in a tool call's output, replaces them in the result the model reads and overwrites earlier copies in the session transcript files on disk. Standard-library Python; sends nothing anywhere.",
+  "author": {
+    "name": "Plerity, Inc."
+  },
+  "homepage": "https://github.com/plerity/secret-output-guard",
+  "repository": "https://github.com/plerity/secret-output-guard",
+  "license": "Apache-2.0",
+  "keywords": ["security", "secrets", "redaction", "hooks", "transcript"]
+}

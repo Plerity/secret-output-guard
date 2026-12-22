@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash|BashOutput|Read|Grep|Task|Agent|TaskOutput|WebFetch|PowerShell|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/run-hook.sh",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

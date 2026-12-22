@@ -1,0 +1,16 @@
+{
+  "name": "plerity",
+  "owner": {
+    "name": "Plerity, Inc."
+  },
+  "metadata": {
+    "description": "Plugins from Plerity, Inc. Currently one: secret-output-guard, a hook that replaces secret-shaped values in tool results and overwrites them in session transcripts."
+  },
+  "plugins": [
+    {
+      "name": "secret-output-guard",
+      "source": "./",
+      "description": "Finds secret-shaped values in a tool call's output, replaces them in the result the model reads and overwrites earlier copies in the session transcript files on disk."
+    }
+  ]
+}
